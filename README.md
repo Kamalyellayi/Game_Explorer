@@ -2,7 +2,7 @@
 
 A browser tool for Level Designers to see how players actually move through LILA BLACK maps: where they walk, loot, fight and die, and which parts of the map nobody visits. It turns 5 days of raw telemetry (1,243 parquet files, 89k events, 796 matches) into an interactive minimap with playback and heatmaps.
 
-**Live tool:** `<ADD YOUR DEPLOYED URL HERE>`  ·  **Docs:** [ARCHITECTURE.md](ARCHITECTURE.md) · [INSIGHTS.md](INSIGHTS.md)
+**Live tool:** `<game-explorer-q9j6-ho5y6gato-kamal-yellayis-projects.vercel.app>`  ·  **Docs:** [ARCHITECTURE.md](ARCHITECTURE.md) · [INSIGHTS.md](INSIGHTS.md)
 
 ![Playback on Lockdown (dark theme)](docs/playback.png)
 
