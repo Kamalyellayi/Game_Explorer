@@ -1,0 +1,8 @@
+[build]
+  publish = "web"
+  # No build step: the JSON + minimaps are committed in web/. Re-run scripts/build_data.py only if the raw data changes.
+
+[[headers]]
+  for = "/maps/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800, immutable"
